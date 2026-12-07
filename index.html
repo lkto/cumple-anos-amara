@@ -60,32 +60,41 @@
       <div class="section-kicker">Nuestro pequeño milagro</div>
       <h2>Un jardín para Aleph</h2>
 
-      <div class="photo-frame">
-        <video class="story-video" controls muted playsinline poster="images/aleph-retrato.jpeg" aria-label="Video de Aleph Amara">
-          Tu navegador no soporta videos HTML5.
-        </video>
-      </div>
-
-      <div class="gallery gallery-carousel" aria-label="Carrusel de fotos de Aleph">
-        <button class="carousel-btn prev" type="button" aria-label="Anterior">‹</button>
-        <div class="carousel-shell">
-          <div class="carousel-track">
-            <div class="carousel-slide"><img src="images/carrusel/1.JPG" alt="Aleph Amara imagen 1"></div>
-            <div class="carousel-slide"><img src="images/carrusel/2.JPG" alt="Aleph Amara imagen 2"></div>
-            <div class="carousel-slide"><img src="images/carrusel/3.JPG" alt="Aleph Amara imagen 3"></div>
-            <div class="carousel-slide"><img src="images/carrusel/4.JPG" alt="Aleph Amara imagen 4"></div>
-            <div class="carousel-slide"><img src="images/carrusel/5.JPG" alt="Aleph Amara imagen 5"></div>
-            <div class="carousel-slide"><img src="images/carrusel/6.JPG" alt="Aleph Amara imagen 6"></div>
-            <div class="carousel-slide"><img src="images/carrusel/7.JPG" alt="Aleph Amara imagen 7"></div>
-            <div class="carousel-slide"><img src="images/carrusel/8.jpg" alt="Aleph Amara imagen 8"></div>
-            <div class="carousel-slide"><img src="images/carrusel/9.JPG" alt="Aleph Amara imagen 9"></div>
-            <div class="carousel-slide"><img src="images/carrusel/10.JPG" alt="Aleph Amara imagen 10"></div>
-            <div class="carousel-slide"><img src="images/carrusel/11.jpg" alt="Aleph Amara imagen 11"></div>
-          </div>
+      <div class="story-media">
+        <div class="photo-frame">
+          <iframe class="story-video" width="560" height="315" src="https://www.youtube.com/embed/8ldV0s1udwQ?si=4f_fn2TjCX2jP1JQ" title="Video de Aleph Amara" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
-        <button class="carousel-btn next" type="button" aria-label="Siguiente">›</button>
-        <div class="carousel-dots" aria-label="Indicadores del carrusel"></div>
+
+        <div class="gallery gallery-carousel" aria-label="Carrusel de fotos de Aleph">
+          <button class="carousel-btn prev" type="button" aria-label="Anterior">‹</button>
+          <div class="carousel-shell">
+            <div class="carousel-track">
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 1 de Aleph"><img src="images/carrusel/1.JPG" alt="Aleph Amara imagen 1"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 2 de Aleph"><img src="images/carrusel/2.JPG" alt="Aleph Amara imagen 2"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 3 de Aleph"><img src="images/carrusel/3.JPG" alt="Aleph Amara imagen 3"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 4 de Aleph"><img src="images/carrusel/4.JPG" alt="Aleph Amara imagen 4"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 5 de Aleph"><img src="images/carrusel/5.JPG" alt="Aleph Amara imagen 5"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 6 de Aleph"><img src="images/carrusel/6.JPG" alt="Aleph Amara imagen 6"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 7 de Aleph"><img src="images/carrusel/7.JPG" alt="Aleph Amara imagen 7"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 8 de Aleph"><img src="images/carrusel/8.jpg" alt="Aleph Amara imagen 8"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 9 de Aleph"><img src="images/carrusel/9.JPG" alt="Aleph Amara imagen 9"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 10 de Aleph"><img src="images/carrusel/10.JPG" alt="Aleph Amara imagen 10"></button>
+              <button class="carousel-slide" type="button" aria-label="Ampliar foto 11 de Aleph"><img src="images/carrusel/11.jpg" alt="Aleph Amara imagen 11"></button>
+            </div>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Siguiente">›</button>
+          <div class="carousel-dots" aria-label="Indicadores del carrusel"></div>
+        </div>
       </div>
+      <dialog class="photo-dialog" aria-label="Foto ampliada de Aleph">
+        <button class="photo-dialog-close" type="button" aria-label="Cerrar foto">×</button>
+        <img alt="">
+        <div class="photo-dialog-controls">
+          <button class="photo-dialog-prev" type="button" aria-label="Foto anterior">‹</button>
+          <a class="photo-dialog-download" href="#" download>Descargar foto</a>
+          <button class="photo-dialog-next" type="button" aria-label="Foto siguiente">›</button>
+        </div>
+      </dialog>
     </section>
    <!-- Sección de Qr -->
     <section class="gift-section">
@@ -93,16 +102,33 @@
       <h2>Lluvia de sobres</h2>
       <p>Tu presencia es el mejor regalo, pero si deseas acompañarnos con un detalle, aquí tienes una forma fácil y segura de hacerlo.</p>
 
-      
       <div class="gift-layout">
-
-
-
-        <div class="gift-cards">
-          <div class="qr-card">
-            <div class="qr-code" aria-label="Código QR de transferencia">
+        <div class="qr-card">
+          <div class="gift-qr-panel">
+            <div class="qr-code">
               <img src="images/qr.jpeg" alt="Código QR para transferencia">
             </div>
+            <span class="gift-qr-caption">Escanea para transferir</span>
+          </div>
+          <div class="gift-actions">
+            <span class="gift-card-kicker">Un detalle con amor</span>
+            <h3>Gracias por acompañarnos</h3>
+            <p>Escanea el código o copia la llave para realizar tu transferencia.</p>
+            <div class="gift-key-box">
+              <span class="qr-label">Llave Bre-B</span>
+              <strong class="gift-key" id="giftKey">@3117857328</strong>
+            </div>
+            <div class="gift-buttons">
+              <button class="button" id="copyGiftKey" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="11" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"></path></svg>
+                Copiar llave
+              </button>
+              <a class="button alt" href="images/qr.jpeg" download>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"></path></svg>
+                Descargar QR
+              </a>
+            </div>
+            <span class="gift-copy-status" id="giftCopyStatus" role="status"></span>
           </div>
         </div>
       </div>
@@ -194,12 +220,22 @@
     <!-- Pie de página final -->
   </main>
 
+  <audio id="backgroundMusic" src="audio/amara_mezcla.mp3" preload="none"></audio>
+  <div class="music-control" id="musicControl" hidden>
+    <span class="music-status" id="musicStatus" role="status"></span>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" title="Reproducir música">
+      <svg id="musicPlayIcon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"></path></svg>
+      <svg id="musicPauseIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"></path></svg>
+    </button>
+  </div>
+
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
   <script src="js/firebase-config.js"></script>
   <script src="js/confirmation.js"></script>
   <script src="js/countdown.js"></script>
   <script src="js/carousel.js"></script>
+  <script src="js/gift.js"></script>
   <script src="js/intro.js"></script>
 </body>
 </html>
