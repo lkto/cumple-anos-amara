@@ -1,241 +1,566 @@
 <!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f9edf1">
-<title>Aleph Amara · Mi primer añito</title>
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/hero.css">
-<link rel="stylesheet" href="css/sections.css">
-<link rel="stylesheet" href="css/countdown.css">
-<link rel="stylesheet" href="css/gallery.css">
-<link rel="stylesheet" href="css/intro.css">
-<link rel="stylesheet" href="css/responsive.css">
-</head>
-<body>
-  <main>
-    <!-- Pantalla de entrada con sobre sorpresa -->
-    <div class="intro-screen" id="introScreen">
-      <div class="intro-copy">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f9edf1" />
+    <title>Aleph Amara · Mi primer añito</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/countdown.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link rel="stylesheet" href="css/intro.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Pantalla de entrada con sobre sorpresa -->
+      <div class="intro-screen" id="introScreen">
+        <div class="intro-copy">
+          <button
+            class="envelope-button"
+            id="openInvitation"
+            type="button"
+            aria-label="Abrir la invitación"
+          >
+            <img
+              class="envelope-image"
+              src="images/flor_open.png"
+              alt="Flor de la invitación"
+            />
+          </button>
 
-        <button class="envelope-button" id="openInvitation" type="button" aria-label="Abrir la invitación">
-          <img class="envelope-image" src="images/flor_open.png" alt="Flor de la invitación">
+          <h1 class="surprise-title">INVITACIÓN ESPECIAL</h1>
+          <p class="intro-hint">Toca la flor para descubrirla</p>
+        </div>
+
+        <div class="magic-cluster" aria-hidden="true">
+          <span
+            class="magic-dot"
+            style="
+              --x1: -10vw;
+              --y1: -8vh;
+              --x2: 8vw;
+              --y2: -16vh;
+              --x3: 18vw;
+              --y3: -30vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: -16vw;
+              --y1: -6vh;
+              --x2: -6vw;
+              --y2: -18vh;
+              --x3: -20vw;
+              --y3: -28vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 6vw;
+              --y1: -6vh;
+              --x2: 18vw;
+              --y2: -14vh;
+              --x3: 24vw;
+              --y3: -26vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: -20vw;
+              --y1: 1vh;
+              --x2: -13vw;
+              --y2: -11vh;
+              --x3: -23vw;
+              --y3: -20vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 18vw;
+              --y1: 2vh;
+              --x2: 19vw;
+              --y2: -12vh;
+              --x3: 26vw;
+              --y3: -18vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: -8vw;
+              --y1: 10vh;
+              --x2: -2vw;
+              --y2: -5vh;
+              --x3: -12vw;
+              --y3: -18vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 12vw;
+              --y1: 10vh;
+              --x2: 7vw;
+              --y2: -4vh;
+              --x3: 18vw;
+              --y3: -15vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: -20vw;
+              --y1: 19vh;
+              --x2: -15vw;
+              --y2: 8vh;
+              --x3: -24vw;
+              --y3: -8vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 20vw;
+              --y1: 18vh;
+              --x2: 13vw;
+              --y2: 9vh;
+              --x3: 24vw;
+              --y3: -7vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: -10vw;
+              --y1: 20vh;
+              --x2: 3vw;
+              --y2: 15vh;
+              --x3: 9vw;
+              --y3: -5vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 2vw;
+              --y1: 18vh;
+              --x2: -5vw;
+              --y2: 18vh;
+              --x3: -10vw;
+              --y3: 3vh;
+            "
+          ></span>
+          <span
+            class="magic-dot"
+            style="
+              --x1: 15vw;
+              --y1: 24vh;
+              --x2: 18vw;
+              --y2: 14vh;
+              --x3: 28vw;
+              --y3: 2vh;
+            "
+          ></span>
+        </div>
+        <div class="intro-bottom">CON CARIÑO, ALEPH AMARA</div>
+      </div>
+
+      <!-- Encabezado principal -->
+      <header class="hero">
+        <div>
+          <h1>Aleph Amara</h1>
+          <div class="kicker">¡Mi primer añito está por llegar!</div>
+          <p class="intro">
+            Mis papitos y yo queremos compartir contigo esta fecha tan especial,
+            llena de amor, alegría y mucha diversión. ¡Te esperamos con muchas
+            ganas de celebrar, compartir y disfrutar juntos!
+          </p>
+        </div>
+        <div class="scroll">DESLIZA PARA DESCUBRIR ↓</div>
+      </header>
+
+      <!-- Sección de recuerdos -->
+      <section class="story">
+        <div class="section-kicker">Nuestro pequeño milagro</div>
+        <h2>Un jardín para Aleph</h2>
+
+        <div class="story-media">
+          <div class="photo-frame">
+            <iframe
+              class="story-video"
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/8ldV0s1udwQ?si=4f_fn2TjCX2jP1JQ"
+              title="Video de Aleph Amara"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div
+            class="gallery gallery-carousel"
+            aria-label="Carrusel de fotos de Aleph"
+          >
+            <button
+              class="carousel-btn prev"
+              type="button"
+              aria-label="Anterior"
+            >
+              ‹
+            </button>
+            <div class="carousel-shell">
+              <div class="carousel-track">
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 1 de Aleph"
+                >
+                  <img src="images/carrusel/1.JPG" alt="Aleph Amara imagen 1" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 2 de Aleph"
+                >
+                  <img src="images/carrusel/2.JPG" alt="Aleph Amara imagen 2" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 3 de Aleph"
+                >
+                  <img src="images/carrusel/3.JPG" alt="Aleph Amara imagen 3" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 4 de Aleph"
+                >
+                  <img src="images/carrusel/4.JPG" alt="Aleph Amara imagen 4" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 5 de Aleph"
+                >
+                  <img src="images/carrusel/5.JPG" alt="Aleph Amara imagen 5" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 6 de Aleph"
+                >
+                  <img src="images/carrusel/6.JPG" alt="Aleph Amara imagen 6" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 7 de Aleph"
+                >
+                  <img src="images/carrusel/7.JPG" alt="Aleph Amara imagen 7" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 8 de Aleph"
+                >
+                  <img src="images/carrusel/8.jpg" alt="Aleph Amara imagen 8" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 9 de Aleph"
+                >
+                  <img src="images/carrusel/9.JPG" alt="Aleph Amara imagen 9" />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 10 de Aleph"
+                >
+                  <img
+                    src="images/carrusel/10.JPG"
+                    alt="Aleph Amara imagen 10"
+                  />
+                </button>
+                <button
+                  class="carousel-slide"
+                  type="button"
+                  aria-label="Ampliar foto 11 de Aleph"
+                >
+                  <img
+                    src="images/carrusel/11.jpg"
+                    alt="Aleph Amara imagen 11"
+                  />
+                </button>
+              </div>
+            </div>
+            <button
+              class="carousel-btn next"
+              type="button"
+              aria-label="Siguiente"
+            >
+              ›
+            </button>
+            <div
+              class="carousel-dots"
+              aria-label="Indicadores del carrusel"
+            ></div>
+          </div>
+        </div>
+        <dialog class="photo-dialog" aria-label="Foto ampliada de Aleph">
+          <button
+            class="photo-dialog-close"
+            type="button"
+            aria-label="Cerrar foto"
+          >
+            ×
+          </button>
+          <img alt="" />
+          <div class="photo-dialog-controls">
+            <button
+              class="photo-dialog-prev"
+              type="button"
+              aria-label="Foto anterior"
+            >
+              ‹
+            </button>
+            <a class="photo-dialog-download" href="#" download
+              >Descargar foto</a
+            >
+            <button
+              class="photo-dialog-next"
+              type="button"
+              aria-label="Foto siguiente"
+            >
+              ›
+            </button>
+          </div>
+        </dialog>
+      </section>
+      <!-- Sección de Qr -->
+      <section class="gift-section">
+        <div class="section-kicker">Un detalle para celebrar</div>
+        <h2>Lluvia de sobres</h2>
+        <p>
+          Tu presencia es el mejor regalo, pero si deseas acompañarnos con un
+          detalle, aquí tienes una forma fácil y segura de hacerlo.
+        </p>
+
+        <div class="gift-layout">
+          <div class="qr-card">
+            <div class="gift-qr-panel">
+              <div class="qr-code">
+                <img src="images/qr.jpeg" alt="Código QR para transferencia" />
+              </div>
+              <span class="gift-qr-caption">Escanea para transferir</span>
+              <div class="gift-buttons">
+                <button class="button" id="copyGiftKey" type="button">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <rect x="8" y="8" width="11" height="12" rx="2"></rect>
+                    <path
+                      d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"
+                    ></path>
+                  </svg>
+                  Copiar llave
+                </button>
+                <a class="button alt" href="images/qr.jpeg" download>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 3v12m-4-4 4 4 4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"
+                    ></path>
+                  </svg>
+                  Descargar QR
+                </a>
+              </div>
+              <span
+                class="gift-copy-status"
+                id="giftCopyStatus"
+                role="status"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de detalles de la fiesta -->
+      <section class="details">
+        <div class="section-kicker">Guarda la fecha</div>
+        <h2>¡Te esperamos!</h2>
+
+        <div class="countdown" id="countdown">
+          <div class="timebox"><b id="days">--</b><span>Días</span></div>
+          <div class="timebox"><b id="hours">--</b><span>Horas</span></div>
+          <div class="timebox"><b id="mins">--</b><span>Minutos</span></div>
+          <div class="timebox"><b id="secs">--</b><span>Segundos</span></div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <small>Fecha</small>
+            <strong>Miércoles<br />6 de enero</strong>
+          </div>
+
+          <div class="card">
+            <small>Hora</small>
+            <strong>2:30 p. m.</strong>
+          </div>
+
+          <div class="card wide">
+            <div class="emoji">📍</div>
+            <small>Lugar</small>
+            <strong
+              >Casa cultural ABUNTO - Barrio Cabi, Sector el desecho </strong
+            ><br />
+            <a
+              class="button alt"
+              href="https://maps.app.goo.gl/Tob7fckHCUaqynZd9"
+              target="_blank"
+              rel="noopener"
+              >Cómo llegar</a
+            >
+          </div>
+        </div>
+
+        <p class="rsvp-deadline" id="rsvpDeadline">
+          Confirma tu asistencia hasta el <strong>25 de diciembre</strong>
+        </p>
+        <button class="button" id="openConfirmationModal" type="button">
+          Confirmar asistencia
         </button>
+      </section>
 
-        <h1 class="surprise-title">INVITACIÓN ESPECIAL </h1>
-        <p class="intro-hint">Toca la flor para descubrirla</p>
+      <div class="modal-backdrop" id="confirmationModal" aria-hidden="true">
+        <div
+          class="modal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="confirmationTitle"
+        >
+          <button
+            class="modal-close"
+            type="button"
+            id="closeConfirmationModal"
+            aria-label="Cerrar formulario"
+          >
+            ×
+          </button>
+          <h3 id="confirmationTitle">Confirmar asistencia</h3>
+
+          <form class="confirmation-form" id="confirmationForm">
+            <label>
+              Nombre completo
+              <input
+                type="text"
+                name="nombreCompleto"
+                placeholder="Escribe tu nombre"
+                required
+              />
+            </label>
+
+            <label>
+              Tiene hijos
+              <select name="tieneHijos" required>
+                <option value="">Selecciona</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+              </select>
+            </label>
+
+            <label class="form-field" id="cuantosHijosField">
+              ¿Cuántos?
+              <input
+                type="number"
+                name="cuantosHijos"
+                min="1"
+                max="10"
+                value="0"
+                placeholder="0"
+              />
+            </label>
+
+            <label>
+              Viene en pareja
+              <select name="vieneEnPareja" required>
+                <option value="">Selecciona</option>
+                <option value="si">Sí</option>
+                <option value="no">No</option>
+              </select>
+            </label>
+
+            <div class="helper-row">
+              <button class="button" type="submit">Enviar</button>
+              <span
+                class="form-status"
+                id="confirmationStatus"
+                aria-live="polite"
+              ></span>
+            </div>
+          </form>
+        </div>
       </div>
 
-      <div class="magic-cluster" aria-hidden="true">
-        <span class="magic-dot" style="--x1:-10vw; --y1:-8vh; --x2:8vw; --y2:-16vh; --x3:18vw; --y3:-30vh;"></span>
-        <span class="magic-dot" style="--x1:-16vw; --y1:-6vh; --x2:-6vw; --y2:-18vh; --x3:-20vw; --y3:-28vh;"></span>
-        <span class="magic-dot" style="--x1:6vw; --y1:-6vh; --x2:18vw; --y2:-14vh; --x3:24vw; --y3:-26vh;"></span>
-        <span class="magic-dot" style="--x1:-20vw; --y1:1vh; --x2:-13vw; --y2:-11vh; --x3:-23vw; --y3:-20vh;"></span>
-        <span class="magic-dot" style="--x1:18vw; --y1:2vh; --x2:19vw; --y2:-12vh; --x3:26vw; --y3:-18vh;"></span>
-        <span class="magic-dot" style="--x1:-8vw; --y1:10vh; --x2:-2vw; --y2:-5vh; --x3:-12vw; --y3:-18vh;"></span>
-        <span class="magic-dot" style="--x1:12vw; --y1:10vh; --x2:7vw; --y2:-4vh; --x3:18vw; --y3:-15vh;"></span>
-        <span class="magic-dot" style="--x1:-20vw; --y1:19vh; --x2:-15vw; --y2:8vh; --x3:-24vw; --y3:-8vh;"></span>
-        <span class="magic-dot" style="--x1:20vw; --y1:18vh; --x2:13vw; --y2:9vh; --x3:24vw; --y3:-7vh;"></span>
-        <span class="magic-dot" style="--x1:-10vw; --y1:20vh; --x2:3vw; --y2:15vh; --x3:9vw; --y3:-5vh;"></span>
-        <span class="magic-dot" style="--x1:2vw; --y1:18vh; --x2:-5vw; --y2:18vh; --x3:-10vw; --y3:3vh;"></span>
-        <span class="magic-dot" style="--x1:15vw; --y1:24vh; --x2:18vw; --y2:14vh; --x3:28vw; --y3:2vh;"></span>
-      </div>
-      <div class="intro-bottom">CON CARIÑO, ALEPH AMARA</div>
+      <!-- Pie de página final -->
+    </main>
+
+    <audio
+      id="backgroundMusic"
+      src="audio/amara_mezcla.mp3"
+      preload="none"
+    ></audio>
+    <div class="music-control" id="musicControl" hidden>
+      <span class="music-status" id="musicStatus" role="status"></span>
+      <button
+        class="music-toggle"
+        id="musicToggle"
+        type="button"
+        aria-label="Reproducir música"
+        title="Reproducir música"
+      >
+        <svg id="musicPlayIcon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M8 5v14l11-7z"></path>
+        </svg>
+        <svg id="musicPauseIcon" viewBox="0 0 24 24" aria-hidden="true" hidden>
+          <path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"></path>
+        </svg>
+      </button>
     </div>
 
-    <!-- Encabezado principal -->
-    <header class="hero">
-      <div>
-
-        <h1>Aleph Amara</h1>
-        <div class="kicker">¡Mi primer añito está por llegar!</div>
-        <p class="intro">Mis papitos y yo queremos compartir contigo esta fecha tan especial, llena de amor, alegría y mucha diversión. ¡No olvides traer tu vestido de baño, tus ganas de jugar y muchas sonrisas <br/>para disfrutar!</p>
-      </div>
-      <div class="scroll">DESLIZA PARA DESCUBRIR ↓</div>
-    </header>
-
-    <!-- Sección de recuerdos -->
-    <section class="story">
-      <div class="section-kicker">Nuestro pequeño milagro</div>
-      <h2>Un jardín para Aleph</h2>
-
-      <div class="story-media">
-        <div class="photo-frame">
-          <iframe class="story-video" width="560" height="315" src="https://www.youtube.com/embed/8ldV0s1udwQ?si=4f_fn2TjCX2jP1JQ" title="Video de Aleph Amara" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-
-        <div class="gallery gallery-carousel" aria-label="Carrusel de fotos de Aleph">
-          <button class="carousel-btn prev" type="button" aria-label="Anterior">‹</button>
-          <div class="carousel-shell">
-            <div class="carousel-track">
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 1 de Aleph"><img src="images/carrusel/1.JPG" alt="Aleph Amara imagen 1"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 2 de Aleph"><img src="images/carrusel/2.JPG" alt="Aleph Amara imagen 2"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 3 de Aleph"><img src="images/carrusel/3.JPG" alt="Aleph Amara imagen 3"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 4 de Aleph"><img src="images/carrusel/4.JPG" alt="Aleph Amara imagen 4"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 5 de Aleph"><img src="images/carrusel/5.JPG" alt="Aleph Amara imagen 5"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 6 de Aleph"><img src="images/carrusel/6.JPG" alt="Aleph Amara imagen 6"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 7 de Aleph"><img src="images/carrusel/7.JPG" alt="Aleph Amara imagen 7"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 8 de Aleph"><img src="images/carrusel/8.jpg" alt="Aleph Amara imagen 8"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 9 de Aleph"><img src="images/carrusel/9.JPG" alt="Aleph Amara imagen 9"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 10 de Aleph"><img src="images/carrusel/10.JPG" alt="Aleph Amara imagen 10"></button>
-              <button class="carousel-slide" type="button" aria-label="Ampliar foto 11 de Aleph"><img src="images/carrusel/11.jpg" alt="Aleph Amara imagen 11"></button>
-            </div>
-          </div>
-          <button class="carousel-btn next" type="button" aria-label="Siguiente">›</button>
-          <div class="carousel-dots" aria-label="Indicadores del carrusel"></div>
-        </div>
-      </div>
-      <dialog class="photo-dialog" aria-label="Foto ampliada de Aleph">
-        <button class="photo-dialog-close" type="button" aria-label="Cerrar foto">×</button>
-        <img alt="">
-        <div class="photo-dialog-controls">
-          <button class="photo-dialog-prev" type="button" aria-label="Foto anterior">‹</button>
-          <a class="photo-dialog-download" href="#" download>Descargar foto</a>
-          <button class="photo-dialog-next" type="button" aria-label="Foto siguiente">›</button>
-        </div>
-      </dialog>
-    </section>
-   <!-- Sección de Qr -->
-    <section class="gift-section">
-      <div class="section-kicker">Un detalle para celebrar </div>
-      <h2>Lluvia de sobres</h2>
-      <p>Tu presencia es el mejor regalo, pero si deseas acompañarnos con un detalle, aquí tienes una forma fácil y segura de hacerlo.</p>
-
-      <div class="gift-layout">
-        <div class="qr-card">
-          <div class="gift-qr-panel">
-            <div class="qr-code">
-              <img src="images/qr.jpeg" alt="Código QR para transferencia">
-            </div>
-            <span class="gift-qr-caption">Escanea para transferir</span>
-          </div>
-          <div class="gift-actions">
-            <span class="gift-card-kicker">Un detalle con amor</span>
-            <h3>Gracias por acompañarnos</h3>
-            <p>Escanea el código o copia la llave para realizar tu transferencia.</p>
-            <div class="gift-key-box">
-              <span class="qr-label">Llave Bre-B</span>
-              <strong class="gift-key" id="giftKey">@3117857328</strong>
-            </div>
-            <div class="gift-buttons">
-              <button class="button" id="copyGiftKey" type="button">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="11" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2"></path></svg>
-                Copiar llave
-              </button>
-              <a class="button alt" href="images/qr.jpeg" download>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"></path></svg>
-                Descargar QR
-              </a>
-            </div>
-            <span class="gift-copy-status" id="giftCopyStatus" role="status"></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sección de detalles de la fiesta -->
-    <section class="details">
-      <div class="section-kicker">Guarda la fecha</div>
-      <h2>¡Te esperamos!</h2>
-
-      <div class="countdown" id="countdown">
-        <div class="timebox"><b id="days">--</b><span>Días</span></div>
-        <div class="timebox"><b id="hours">--</b><span>Horas</span></div>
-        <div class="timebox"><b id="mins">--</b><span>Minutos</span></div>
-        <div class="timebox"><b id="secs">--</b><span>Segundos</span></div>
-      </div>
-
-      <div class="cards">
-        <div class="card">
-          <small>Fecha</small>
-          <strong>Miércoles<br>6 de enero</strong>
-        </div>
-
-        <div class="card">
-          <small>Hora</small>
-          <strong>2:00 p. m.</strong>
-        </div>
-
-        <div class="card wide">
-          <div class="emoji">📍</div>
-          <small>Lugar</small>
-          <strong>Citara</strong><br>
-          <a class="button alt" href="https://maps.app.goo.gl/DUwgRZa3cjPyCNp66?g_st=ic" target="_blank" rel="noopener">Cómo llegar</a>
-        </div>
-      </div>
-
-      <p class="rsvp-deadline" id="rsvpDeadline">Confirma tu asistencia hasta el <strong>25 de diciembre</strong></p>
-      <button class="button" id="openConfirmationModal" type="button">Confirmar asistencia</button>
-    </section>
-
-    <div class="modal-backdrop" id="confirmationModal" aria-hidden="true">
-      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle">
-        <button class="modal-close" type="button" id="closeConfirmationModal" aria-label="Cerrar formulario">×</button>
-        <h3 id="confirmationTitle">Confirmar asistencia</h3>
-
-        <form class="confirmation-form" id="confirmationForm">
-          <label>
-            Nombre completo
-            <input type="text" name="nombreCompleto" placeholder="Escribe tu nombre" required>
-          </label>
-
-          <label>
-            Tiene hijos
-            <select name="tieneHijos" required>
-              <option value="">Selecciona</option>
-              <option value="si">Sí</option>
-              <option value="no">No</option>
-            </select>
-          </label>
-
-          <label class="form-field" id="cuantosHijosField">
-            ¿Cuántos?
-            <input type="number" name="cuantosHijos" min="1" max="10" value="0" placeholder="0">
-          </label>
-
-          <fieldset class="form-field kids-menu is-hidden" id="platosNinosField">
-            <legend>Menú infantil</legend>
-            <p class="kids-menu-note">Solo para los niños: elige un plato para cada uno.</p>
-            <div class="kids-menu-list" id="platosNinosList"></div>
-          </fieldset>
-
-          <label>
-            Viene en pareja
-            <select name="vieneEnPareja" required>
-              <option value="">Selecciona</option>
-              <option value="si">Sí</option>
-              <option value="no">No</option>
-            </select>
-          </label>
-
-          <div class="helper-row">
-            <button class="button" type="submit">Enviar</button>
-            <span class="form-status" id="confirmationStatus" aria-live="polite"></span>
-          </div>
-        </form>
-      </div>
-    </div>
-
-    <!-- Pie de página final -->
-  </main>
-
-  <audio id="backgroundMusic" src="audio/amara_mezcla.mp3" preload="none"></audio>
-  <div class="music-control" id="musicControl" hidden>
-    <span class="music-status" id="musicStatus" role="status"></span>
-    <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" title="Reproducir música">
-      <svg id="musicPlayIcon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"></path></svg>
-      <svg id="musicPauseIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"></path></svg>
-    </button>
-  </div>
-
-  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-  <script src="js/firebase-config.js"></script>
-  <script src="js/confirmation.js"></script>
-  <script src="js/countdown.js"></script>
-  <script src="js/carousel.js"></script>
-  <script src="js/gift.js"></script>
-  <script src="js/intro.js"></script>
-</body>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/confirmation.js?v=2"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/gift.js"></script>
+    <script src="js/intro.js"></script>
+  </body>
 </html>

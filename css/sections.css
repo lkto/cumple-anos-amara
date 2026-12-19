@@ -10,7 +10,9 @@ section {
 }
 
 .section-kicker {
-  font: 600 10px Arial, sans-serif;
+  font:
+    600 10px Arial,
+    sans-serif;
   letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--sage);
@@ -31,21 +33,27 @@ h2 {
 
 .story {
   padding: 56px 22px;
-  background-image: linear-gradient(rgba(255, 247, 249, 0.7), rgba(250, 241, 236, 0.78)), url('../images/pages/4.png');
+  background-image:
+    linear-gradient(rgba(255, 247, 249, 0.7), rgba(250, 241, 236, 0.78)),
+    url("../images/pages/4.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .details {
-  background-image: linear-gradient(rgba(255, 249, 251, 0.72), rgba(245, 235, 223, 0.72)), url('../images/pages/9.png');
+  background-image:
+    linear-gradient(rgba(255, 249, 251, 0.72), rgba(245, 235, 223, 0.72)),
+    url("../images/pages/9.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .gift-section {
-  background-image: linear-gradient(rgba(255, 249, 251, 0.72), rgba(245, 235, 223, 0.72)), url('../images/pages/7.png');
+  background-image:
+    linear-gradient(rgba(255, 249, 251, 0.72), rgba(245, 235, 223, 0.72)),
+    url("../images/pages/7.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -93,7 +101,7 @@ h2 {
   min-height: 300px;
   display: grid;
   place-items: center;
-  background: rgba(255,255,255,0.22);
+  background: rgba(255, 255, 255, 0.22);
   border: 1px solid rgba(137, 86, 111, 0.2);
   border-radius: 22px;
   backdrop-filter: blur(2px);
@@ -121,18 +129,66 @@ h2 {
   animation: fallEnvelope 8s linear infinite;
 }
 
-.envelope-rain span:nth-child(1) { left: 8%; top: -10%; animation-delay: 0s; }
-.envelope-rain span:nth-child(2) { left: 22%; top: -12%; animation-delay: 1s; }
-.envelope-rain span:nth-child(3) { left: 38%; top: -18%; animation-delay: 2s; }
-.envelope-rain span:nth-child(4) { left: 52%; top: -8%; animation-delay: 3s; }
-.envelope-rain span:nth-child(5) { left: 68%; top: -16%; animation-delay: 1.5s; }
-.envelope-rain span:nth-child(6) { left: 82%; top: -12%; animation-delay: 2.5s; }
-.envelope-rain span:nth-child(7) { left: 12%; top: 45%; animation-delay: 4s; }
-.envelope-rain span:nth-child(8) { left: 30%; top: 38%; animation-delay: 5s; }
-.envelope-rain span:nth-child(9) { left: 58%; top: 40%; animation-delay: 2.8s; }
-.envelope-rain span:nth-child(10) { left: 76%; top: 52%; animation-delay: 4.5s; }
-.envelope-rain span:nth-child(11) { left: 48%; top: 22%; animation-delay: 6s; }
-.envelope-rain span:nth-child(12) { left: 88%; top: 30%; animation-delay: 3.8s; }
+.envelope-rain span:nth-child(1) {
+  left: 8%;
+  top: -10%;
+  animation-delay: 0s;
+}
+.envelope-rain span:nth-child(2) {
+  left: 22%;
+  top: -12%;
+  animation-delay: 1s;
+}
+.envelope-rain span:nth-child(3) {
+  left: 38%;
+  top: -18%;
+  animation-delay: 2s;
+}
+.envelope-rain span:nth-child(4) {
+  left: 52%;
+  top: -8%;
+  animation-delay: 3s;
+}
+.envelope-rain span:nth-child(5) {
+  left: 68%;
+  top: -16%;
+  animation-delay: 1.5s;
+}
+.envelope-rain span:nth-child(6) {
+  left: 82%;
+  top: -12%;
+  animation-delay: 2.5s;
+}
+.envelope-rain span:nth-child(7) {
+  left: 12%;
+  top: 45%;
+  animation-delay: 4s;
+}
+.envelope-rain span:nth-child(8) {
+  left: 30%;
+  top: 38%;
+  animation-delay: 5s;
+}
+.envelope-rain span:nth-child(9) {
+  left: 58%;
+  top: 40%;
+  animation-delay: 2.8s;
+}
+.envelope-rain span:nth-child(10) {
+  left: 76%;
+  top: 52%;
+  animation-delay: 4.5s;
+}
+.envelope-rain span:nth-child(11) {
+  left: 48%;
+  top: 22%;
+  animation-delay: 6s;
+}
+.envelope-rain span:nth-child(12) {
+  left: 88%;
+  top: 30%;
+  animation-delay: 3.8s;
+}
 
 .gift-message {
   position: relative;
@@ -157,7 +213,7 @@ h2 {
 
 .qr-card,
 .transfer-card {
-  background: rgba(255,255,255,0.74);
+  background: rgba(255, 255, 255, 0.74);
   border: 1px solid rgba(137, 86, 111, 0.18);
   border-radius: 20px;
   padding: 22px 20px;
@@ -166,7 +222,8 @@ h2 {
 
 .qr-card {
   display: grid;
-  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  width: min(100%, 360px);
+  margin-inline: auto;
   padding: 0;
   border-color: rgba(137, 86, 111, 0.16);
   border-radius: 24px;
@@ -185,7 +242,9 @@ h2 {
 }
 
 .gift-qr-caption {
-  font: 600 10px Arial, sans-serif;
+  font:
+    600 10px Arial,
+    sans-serif;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--deep);
@@ -201,7 +260,9 @@ h2 {
 
 .gift-card-kicker {
   color: var(--sage);
-  font: 600 10px Arial, sans-serif;
+  font:
+    600 10px Arial,
+    sans-serif;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
@@ -233,19 +294,22 @@ h2 {
 
 .gift-buttons {
   display: flex;
-  flex-wrap: wrap;
+  width: 100%;
   gap: 8px;
 }
 
-.gift-actions .button {
+.gift-buttons .button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 7px;
   margin: 0;
-  padding: 12px 14px;
-  font-size: 10px;
-  letter-spacing: 0.7px;
+  min-height: 44px;
+  min-width: 0;
+  flex: 1 1 0;
+  padding: 10px 5px;
+  font-size: 9px;
+  letter-spacing: 0.2px;
 }
 
 .gift-buttons svg {
@@ -261,8 +325,9 @@ h2 {
 }
 
 .gift-copy-status {
-  margin-top: 10px;
-  font: 12px/1.5 Arial, sans-serif;
+  font:
+    12px/1.5 Arial,
+    sans-serif;
   color: var(--deep);
 }
 
@@ -271,7 +336,9 @@ h2 {
 }
 
 .qr-label {
-  font: 600 10px Arial, sans-serif;
+  font:
+    600 10px Arial,
+    sans-serif;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--sage);
@@ -306,10 +373,6 @@ h2 {
     margin-top: 20px;
   }
 
-  .qr-card {
-    grid-template-columns: 1fr;
-  }
-
   .gift-qr-panel {
     gap: 8px;
     padding: 16px;
@@ -326,19 +389,6 @@ h2 {
   .gift-key-box {
     margin: 14px 0;
   }
-
-  .gift-buttons {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-  }
-
-  .gift-actions .button {
-    min-height: 44px;
-    padding: 10px 5px;
-    font-size: 9px;
-    letter-spacing: 0.2px;
-  }
 }
 
 .transfer-card {
@@ -347,7 +397,9 @@ h2 {
 
 .transfer-card small {
   display: block;
-  font: 600 10px Arial, sans-serif;
+  font:
+    600 10px Arial,
+    sans-serif;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--sage);
@@ -402,7 +454,9 @@ h2 {
 
 .card small {
   display: block;
-  font: 10px Arial, sans-serif;
+  font:
+    10px Arial,
+    sans-serif;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--sage);
@@ -428,12 +482,17 @@ h2 {
   text-decoration: none;
   background: var(--deep);
   color: white;
-  font: 600 11px Arial, sans-serif;
+  font:
+    600 11px Arial,
+    sans-serif;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   cursor: pointer;
   box-shadow: 0 12px 24px rgba(137, 86, 111, 0.2);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
 }
 
 .button:hover {
@@ -450,7 +509,9 @@ h2 {
 
 .rsvp-deadline {
   margin: 18px auto 4px;
-  font: italic 16px Georgia, serif;
+  font:
+    italic 16px Georgia,
+    serif;
   color: var(--deep);
 }
 
@@ -458,7 +519,9 @@ h2 {
   display: inline-block;
   padding: 8px 14px;
   border-radius: 999px;
-  font: 600 13px Arial, sans-serif;
+  font:
+    600 13px Arial,
+    sans-serif;
   background: rgba(188, 84, 84, 0.1);
   color: #8f2d2d;
 }
@@ -524,7 +587,9 @@ h2 {
 .confirmation-form label {
   display: grid;
   gap: 7px;
-  font: 600 12px Arial, sans-serif;
+  font:
+    600 12px Arial,
+    sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--sage);
@@ -536,7 +601,9 @@ h2 {
   border: 1px solid #d8bcc7;
   border-radius: 12px;
   padding: 12px 14px;
-  font: 16px Georgia, serif;
+  font:
+    16px Georgia,
+    serif;
   color: #4d3941;
   background: #fff;
 }
@@ -560,37 +627,12 @@ h2 {
   display: none;
 }
 
-.kids-menu {
-  margin: 0;
-  padding: 14px 14px 16px;
-  border: 1px dashed #d8bcc7;
-  border-radius: 16px;
-  background: rgba(199, 127, 157, 0.05);
-}
-
-.kids-menu legend {
-  padding: 0 6px;
-  font: 600 12px Arial, sans-serif;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--deep);
-}
-
-.kids-menu-note {
-  margin: 0 0 12px;
-  font: italic 14px Georgia, serif;
-  color: #7a5f6a;
-}
-
-.kids-menu-list {
-  display: grid;
-  gap: 10px;
-}
-
 .form-status {
   min-height: 22px;
   margin-top: 2px;
-  font: 600 12px Arial, sans-serif;
+  font:
+    600 12px Arial,
+    sans-serif;
   color: var(--deep);
   display: inline-flex;
   align-items: center;
@@ -608,4 +650,3 @@ h2 {
   background: rgba(188, 84, 84, 0.1);
   color: #8f2d2d;
 }
-
