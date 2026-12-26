@@ -12,8 +12,8 @@ const cuantosHijosField = document.getElementById('cuantosHijosField');
 const cuantosHijosInput = confirmationForm.querySelector('input[name="cuantosHijos"]');
 const rsvpDeadlineText = document.getElementById('rsvpDeadline');
 
-// Fecha límite de confirmación: hasta el 25 de diciembre a las 11:59 p. m. (hora de Colombia).
-const RSVP_DEADLINE = new Date('2026-12-26T00:00:00-05:00').getTime();
+// Fecha límite de confirmación: hasta el 28 de diciembre a las 11:59 p. m. (hora de Colombia).
+const RSVP_DEADLINE = new Date('2026-12-29T00:00:00-05:00').getTime();
 
 function isRsvpClosed() {
   return Date.now() >= RSVP_DEADLINE;
@@ -23,7 +23,7 @@ function updateRsvpAvailability() {
   if (!isRsvpClosed()) return false;
   openConfirmationModalButton.disabled = true;
   rsvpDeadlineText.classList.add('is-closed');
-  rsvpDeadlineText.textContent = 'La fecha de confirmación terminó el 25 de diciembre.';
+  rsvpDeadlineText.textContent = 'La fecha de confirmación terminó el 28 de diciembre.';
   return true;
 }
 
